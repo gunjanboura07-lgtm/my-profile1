@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <title>Gunjan Portfolio</title>
+</head>
+
+<body>
+
+    
+    <header>
+        <h1>Gunjan Portfolio</h1>
+
+        
+        <button onclick="toggleMode()">Toggle Dark Mode</button>
+
+        
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <!-- Show/Hide Button -->
+            <button onclick="toggleContent()">Show/Hide</button>
+
+            <img src="gunjan.jpeg" alt="Gunjan profile picture" width="200">
+
+            <p id="aboutText">
+                Hello! My name is Gunjan. I am currently pursuing BCA and I am interested
+                in web development and data analytics.
+            </p>
+
+            <p>
+                I enjoy learning new technologies and building projects that improve my skills.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Skills</h2>
+
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (Basic)</li>
+                <li>Python</li>
+                <li>C++</li>
+                <li>DSA</li>
+            </ul>
+
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <!-- 📝 To-Do List Feature -->
+        <section>
+            <h2>My Tasks</h2>
+            <input type="text" id="task" placeholder="Enter task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="list"></ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <!-- Form with JS validation -->
+            <form onsubmit="return validateForm()">
+
+                <label>Name:</label><br>
+                <input type="text" id="name"><br>
+                <span id="nameError" style="color:red;"></span><br><br>
+
+                <label>Email:</label><br>
+                <input type="email" id="email"><br>
+                <span id="emailError" style="color:red;"></span><br><br>
+
+                <label>Message:</label><br>
+                <textarea id="message" rows="5"></textarea><br><br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <p>
+                Visit my profiles:
+                <a href="https://github.com/gunjanboura07-lgtm/desktop-tutorial.git" target="_blank">GitHub</a> |
+                <a href="https://www.linkedin.com/in/gunjan-boura-9155b8325" target="_blank">LinkedIn</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Gunjan. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ✅ Correct JS Placement -->
+    <script src="style.js"></script>
+
+</body>
+</html>

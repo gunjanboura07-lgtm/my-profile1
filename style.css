@@ -1,0 +1,139 @@
+/* ---------------- Day 1: Reset ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------------- Body Styling ---------------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------------- Header ---------------- */
+header {
+  background: #1e293b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* ---------------- Navigation (Flexbox) ---------------- */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  background: #334155;
+}
+
+nav ul li {
+  margin: 10px;
+}
+
+/* Element + pseudo selector */
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+nav ul li a:hover {
+  background: #f59e0b;
+  border-radius: 5px;
+}
+
+/* ---------------- Sections ---------------- */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* ---------------- About Image ---------------- */
+#about img {
+  border-radius: 50%;
+  margin: 15px 0;
+  border: 3px solid #f59e0b;
+}
+
+/* ---------------- Skills (Grid Layout) ---------------- */
+#skills ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  list-style: none;
+  margin-top: 20px;
+}
+
+/* Class selector */
+#skills li {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ---------------- Form Styling ---------------- */
+form {
+  max-width: 400px;
+  margin: auto;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* ---------------- Button ---------------- */
+button {
+  background: #1e293b;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+  background: #f59e0b;
+  transform: scale(1.05);
+}
+
+/* ---------------- Links ---------------- */
+a {
+  color: #f59e0b;
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1e293b;
+  color: white;
+}
+
+/* ---------------- Day 5: Responsive Design ---------------- */
+@media (max-width: 768px) {
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  #skills ul {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 30px 10px;
+  }
+}
